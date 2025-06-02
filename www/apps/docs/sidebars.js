@@ -383,6 +383,14 @@ module.exports = {
             },
             {
               type: "doc",
+              id: "deployments/server/deploying-on-aws-using-terraform",
+              label: "Deploy on AWS using Terraform",
+              customProps: {
+                iconName: "tools",
+              },
+            },
+            {
+              type: "doc",
               id: "deployments/server/general-guide",
               label: "General Deployment",
               customProps: {
@@ -453,6 +461,14 @@ module.exports = {
               label: "General Deployment",
               customProps: {
                 iconName: "academic-cap-solid",
+              },
+            },
+            {
+              type: "doc",
+              id: "deployments/storefront/deploying-next-on-aws-using-terraform",
+              label: "Deploy Next.js Storefront on AWS",
+              customProps: {
+                iconName: "tools",
               },
             },
           ],

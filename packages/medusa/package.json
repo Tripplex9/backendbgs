@@ -104,6 +104,7 @@
     "@medusajs/promotion": "2.8.7",
     "@medusajs/region": "2.8.7",
     "@medusajs/sales-channel": "2.8.7",
+    "@medusajs/settings": "workspace:^",
     "@medusajs/stock-location": "2.8.7",
     "@medusajs/store": "2.8.7",
     "@medusajs/tax": "2.8.7",

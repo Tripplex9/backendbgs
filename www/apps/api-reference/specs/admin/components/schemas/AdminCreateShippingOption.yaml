@@ -86,3 +86,6 @@ properties:
     description: The shipping option's rules.
     items:
       $ref: ./AdminCreateShippingOptionRule.yaml
+  metadata:
+    type: object
+    description: The shipping option's metadata, used to store custom key-value pairs.
